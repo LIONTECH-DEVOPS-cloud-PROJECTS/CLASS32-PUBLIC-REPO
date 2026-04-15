@@ -13,3 +13,4 @@ ADD THE ALIAS OF TRHE REPO
 EGG
 
 git remote add https://github.com/CLASS32-DEVOPS-cloud/CLASS32-PUBLIC-REPO.git
+fonchams practise
